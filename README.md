@@ -7,9 +7,9 @@ It combines hierarchical RAG, knowledge-graph reasoning, episodic memory of past
 
 ## Why Nexus is different
 
-Most agent demos stop at "LLM + a few tools". Helix goes further in concrete, engineering-level ways:
+Most agent demos stop at "LLM + a few tools". Nexus goes further in concrete, engineering-level ways:
 
-| Capability | Typical agents | Helix |
+| Capability | Typical agents | Nexus |
 |---|---|---|
 | **Document understanding** | Flat chunking + vector search | Hierarchical parent/child chunking → hybrid dense+sparse retrieval → parent expansion |
 | **Knowledge** | Pure vector *or* pure graph | Dual-store GraphRAG (Qdrant + Neo4j) with grounding verification, fuzzy + structural entity resolution |
@@ -246,7 +246,7 @@ Open the console, create a thread, upload documents if needed, and start chattin
 - [ ] Persist episodic memory across restarts with stronger schema migrations
 - [ ] Multi-user / multi-tenant isolation
 - [ ] Additional document types and OCR
-- [ ] Optional web UI polish with the original Helix brand assets
+- [ ] Optional web UI polish with the original Nexus brand assets
 
 ---
 
